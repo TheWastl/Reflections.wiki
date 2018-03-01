@@ -4,10 +4,11 @@ In Reflections, we have 11 stacks: a main stack, on which all operations are per
 
 ## Main stack
 
-There are only two instructions to modify the main stack, while ignoring the values:
+There are only three instructions to modify the main stack, while ignoring the values:
 
     : Double the top value
     ; Pop the top value
+    ~ Push the size of the main stack
 
 ## Interaction
 
