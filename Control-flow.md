@@ -11,4 +11,6 @@ The instruction pointer (IP) can move in four directions: north, east, south, an
          <  W ? W T
          X  T T T T
 
+In addition, there is the `?` command, which will randomly change the IP direction. It will never reverse the direction, so there are three possible directions afterwards.
+
 If the instruction pointer leaves the program field, the program will end.
