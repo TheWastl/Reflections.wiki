@@ -1,3 +1,3 @@
 ### Welcome to the Reflections wiki!
 
-Reflections is a two-dimensional, stack-based, esoteric programming language. The special thing about it is that there are four commands whose behaviour is determined by the position in the coordinate system of the program.
+Reflections is a two-dimensional, stack-based, esoteric programming language. The special thing about it is that there are four commands whose behaviour is determined by the position in the coordinate system of the program. And you will need these commands.
