@@ -23,7 +23,8 @@ All functions are arranged in the coordinate system. See [here](https://thewastl
 
 ### Single calls
 
-    _ Call the function at the current position once. It will pop the needed number of values from the stack.
+    _ Call the function at the current position once.
+      It will pop the needed number of values from the stack.
 
 ### Repeated calls
 
