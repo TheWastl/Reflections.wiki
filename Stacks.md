@@ -56,7 +56,7 @@ But this will give an error:
     n)  Move a value from the nth secondary stack to the main stack
      (n Move a value from the main stack to the nth secondary stack
 
-Here, the brack `()` has to be in the executed line, but the number does always have to be left/right of the bracket:
+Here, the bracket `()` has to be in the executed line, but the number does always have to be left/right of the bracket:
 
     Move a value from stack 0 to the main stack:
 
