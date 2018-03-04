@@ -61,9 +61,15 @@ If a string is pushed, the first character will be on top of the stack.
 #### Time
 * time(0): Push current time in seconds since 00:00:00 1970-01-01 UTC
 * process_time(2): Pop t, f; push time value f for t:
-  f = 0: local time string
-  f = 1: year
-
+  * f = 0: all string (e.g. Sun Mar 04 2018 21:27:45 GMT+0100)
+  * f = 1: year number
+  * f = 2: month number (0..11)
+  * f = 3: day of month (1..31)
+  * f = 4: weekday number (0 = Sunday)
+  * f = 5: hours (0..23)
+  * f = 6: minutes (0..59)
+  * f = 7: seconds (0..59)
+#### Other
 * quine(0): Push the program's source
 
 ### Single calls
