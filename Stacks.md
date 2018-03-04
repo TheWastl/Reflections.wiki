@@ -1,4 +1,4 @@
-In Reflections, we have 11 stacks: a main stack, on which all operations are performed, and ten secondary stacks called `0`-`9`.
+In Reflections, we have 11 stacks: a main stack, on which all operations are performed, and ten secondary stacks called `0`-`9`. Every stack contains a certain number of integers.
 
 # Operations on the stacks
 
