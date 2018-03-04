@@ -19,7 +19,52 @@ The origin is initially in the northwestern corner (the starting point of the [[
 
 ## Functions
 
-All functions are arranged in the coordinate system. See [here](https://thewastl.github.io/Reflections/field.html) for an up-to-date map. There are two ways to call a function.
+All functions are arranged in the coordinate system. There are two ways to call a function. See [here](https://thewastl.github.io/Reflections/field.html) how the functions are arranged.
+
+### List of Functions
+
+Form: `<name>(<number of items popped/args>): <description>`.
+If a string is pushed, the first character will be on top of the stack.
+
+#### I/O
+* print(1): Print a character
+* read(0): Read a line from STDIN
+#### String
+* num2str(1): Convert a number to a base-10 string
+* str2num(1): Convert a digit to a number < 10. If the argument is not a digit, -1 will be pushed
+* uc(1): Make a character upper case
+* lc(1): Make a character lower case
+#### Arithmetic
+* add(2): Pop a, b; push a+b
+* multiply(2): Pop a, b; push a&times;b
+* subtract(2): Pop a, b; push a-b
+* divide(2): Pop a, b; push a&div;b
+* power(2): Pop a, e; push a<sup>e</sup>
+* sqrt(1): Pop a; push x where x<sup>2</sup> &le; a < (x+1)<sup>2</sup> (x = &lfloor;&radic;a&rfloor;
+* abs(1): Pop a; push |a|
+* mod(2): Pop a, b; push a modulo b
+* lt(2): Pop a, b; push a<b
+* eq(2): Pop a, b; push a=b
+* gt(2): Pop a, b; push a>b
+#### Logical
+* land(2): Pop a, b; push a &and; b (a && b)
+* lor(2): Pop a, b; push a &or; b (a || b)
+* lxor(2): Pop a, b; push a &veebar; b (a ^^ b)
+* lnot(1): Pop a; push &not; a (!a)
+#### Bitwise
+* band(2): Bitwise and (a & b)
+* bor(2): Bitwise or (a | b)
+* bxor(2): Bitwise xor (a ^ b)
+* bnot(2): Pop a, b; push bitwise not of a, respecting b bits (~a & ((1 << b) - 1))
+* lshift(2): Pop a, b; shift a left by b bits and push (a << b)
+* rshift(2): Pop a, b; shift a right by b bits and push (a >> b)
+#### Time
+* time(0): Push current time in seconds since 00:00:00 1970-01-01 UTC
+* process_time(2): Pop t, f; push time value f for t:
+  f = 0: local time string
+  f = 1: year
+
+* quine(0): Push the program's source
 
 ### Single calls
 
