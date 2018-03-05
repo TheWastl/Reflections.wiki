@@ -15,4 +15,4 @@ In addition, there is the `?` command, which will randomly change the IP directi
 
 If the instruction pointer leaves the program field, the program will end.
 
-[Continue Tutorial](Stacks)
+<span style='text-align: center;'>Tutorial</span>
