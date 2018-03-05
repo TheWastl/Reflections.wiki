@@ -38,7 +38,7 @@ If a string is pushed, the first character will be on top of the stack.
 * add(2): Pop a, b; push a+b
 * multiply(2): Pop a, b; push a&times;b
 * subtract(2): Pop a, b; push a-b
-* divide(2): Pop a, b; push a&div;b
+* divide(2): Pop a, b; push &lfloor;a&div;b&rfloor;
 * power(2): Pop a, e; push a<sup>e</sup>
 * sqrt(1): Pop a; push x where x<sup>2</sup> &le; a < (x+1)<sup>2</sup> (x = &lfloor;&radic;a&rfloor;)
 * abs(1): Pop a; push |a|
