@@ -115,4 +115,4 @@ This code outputs the [Fibonacci sequence](https://en.wikipedia.org/wiki/Fibonac
 
 ## Explanation:
 
-First, we push 32 (a space) at (8|4) and push it to stack 1. Then, we push 0 (0|2) and 1 (1|1) and move these two values to stack 0. Then we enter the loop, which I will let you understand yourself.
+First, we push 32 (a space) at (8|4) and push it to stack 1. Then, we push 0 (0|2) and 1 (1|1) and move these two values to stack 0. Then we enter the loop, which I will let you figure out yourself.
