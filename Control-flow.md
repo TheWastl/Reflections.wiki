@@ -1,4 +1,3 @@
-[<<< Home](Home) [Stacks >>>](Stacks)
 The instruction pointer (IP) can move in four directions: north, east, south, and west. Initially, it's in the northwestern (i.e. top left) corner of the program, and it moves east. There are a few commands to change its direction, and similar commands, called traps, are used to end the program. The following table shows what these commands do, depending on the original IP direction. `T` means trap (end the program). A question mark `?` indicates that the top value of the stack is popped: If it's zero, the IP will turn left, else right.
 
     Before: N E S W
