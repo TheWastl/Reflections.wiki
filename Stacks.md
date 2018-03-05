@@ -10,6 +10,14 @@ There are only three instructions to modify the main stack, while ignoring the v
     ; Pop the top value
     ~ Push the size of the main stack
 
+#### Example
+
+This code empties the main stack:
+
+    \ / --> Leave here when done
+    >~<
+    \;/
+
 ## Interaction
 
 ### Whole stacks
@@ -51,6 +59,12 @@ But this will give an error:
 
     OUT
 
+#### Example
+
+So, assuming that stack 0 is empty, we can also empty the main stack with the following:
+
+    =0 --> Leave here when done
+
 ### Single values
 
     n)  Move a value from the nth secondary stack to the main stack
@@ -75,3 +89,11 @@ Here, the bracket `()` has to be in the executed line, but the number does alway
      V
 
     OUT
+
+#### Example
+
+The following code reverses the main stack (assuming stack 0 is empty):
+
+    \  /0 --> Leave here when done
+    >~ <
+    \(0/
