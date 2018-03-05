@@ -100,3 +100,19 @@ Examples:
         7  1, 2, 3
 
 All arguments that are not in the list will be taken from the stack first, and then kept for all calls. Then the function is called as long as the stack is still big enough.
+
+# Example
+
+This code outputs the [Fibonacci sequence](https://en.wikipedia.org/wiki/Fibonacci_number):
+
+            \
+    /*\   /# (0:0\
+    * 0   \_ (0\/ :(0\
+      \       v/#@/_ /
+            *1)0)*
+    \     (1/ : \\/
+              \(1/
+
+## Explanation:
+
+First, we push 32 (a space) at (8|4) and push it to stack 1. Then, we push 0 (0|2) and 1 (1|1) and move these two values to stack 0. Then we enter the loop, which I will let you understand yourself.
