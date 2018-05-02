@@ -21,3 +21,18 @@ The following code will result in an infinite loop:
 
     v\
     \/
+
+Although I think this is quite self-explanatory, I'll explain it here:
+
+* `v` reflects the IP downwards
+* `\` reflects the IP right
+* `/` reflects the IP up
+* `\` reflects the IP left
+* `v` reflects the IP down
+* ...
+
+The IP takes the following way:
+
+	→v←\
+	 ↓ ↑
+	 \→/
