@@ -18,6 +18,24 @@ This code empties the main stack:
     >~<
     \;/
 
+IP way:
+
+	→\   /→
+	 ↓   ↑
+	 >→~→<
+	 ↑   ↓
+	 \←←←/
+
+1. `\` reflects the IP down
+2. `>` reflects the IP right
+3. `~` pushes the stack size
+4. `<` is a conditional reflection:
+	* if stack is empty (0): reflect up -> step 7
+	* else: reflect down -> step 5
+5. `/` reflects the IP left
+6. `\` reflects the IP up -> step 2
+7. `/` reflects the IP right
+
 ## Interaction
 
 ### Whole stacks
@@ -97,3 +115,23 @@ The following code reverses the main stack (assuming stack 0 is empty):
     \  /0 --> Leave here when done
     >~ <
     \(0/
+
+IP way:
+
+	→\    /→0→
+	 ↓    ↑
+	 >→~→→<
+	 ↑    ↓
+	 \←(0←/
+
+1. `\` reflects the IP down
+2. `>` reflects the IP right
+3. `~` pushes the stack size
+4. `<` conditional reflection:
+	* if stack is empty/all on stack 0 (size 0): reflect up -> step 8
+	* else: reflect down -> step 5
+5. `/` reflects the IP left
+6. `(0` move the top value to stack 0 -> stack is put to stack 0 in reverse order
+7. `\` reflects the IP up -> step 2
+8. `/` reflects the IP right
+9. `0` swaps main stack and stack 0 -> reversed stack is put back to main stack
