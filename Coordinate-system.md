@@ -79,7 +79,7 @@ If a string is pushed, the first character will be on top of the stack.
 
 ### Repeated calls
 
-Functions can be called repeatedly without constructing a loop yourself with the `@` command. This will first pop a value of the stack. If the function pushes anything onto the stack, the result of the first execution will be on top of the stack.
+Functions can be called repeatedly without constructing a loop yourself with the `@` command. This will first pop a value of the stack. **If the function pushes anything onto the stack, the result of the first execution will be on top of the stack. Executions do not use the result of previous executions as arguments.**
 
 #### Repetition with constant arguments
 
@@ -115,4 +115,6 @@ This code outputs the [Fibonacci sequence](https://en.wikipedia.org/wiki/Fibonac
 
 ## Explanation:
 
-First, we push 32 (a space) at (8|4) and push it to stack 1. Then, we push 0 (0|2) and 1 (1|1) and move these two values to stack 0. Then we enter the loop, which I will let you figure out yourself.
+First, we push 32 (a space) at (8|4) and push it to stack 1. Then, we push 0 (0*2) and 1 (1*1) and move these two values to stack 0. Now we are at the `v`, which starts an infinite loop:
+
+`1):(1` copies the top value of stack 1 to the main stack (get, copy, put). This is always a space. `0):(0` does the same to stack 0 while redefining (0|0) with `#`. `_` at (3|0) converts the value to a string, and then the whole stack is printed by pushing 1 with `*` and repeatedly calling print via `@` at (1|0). `0:(0` gets both last values from stack 0 and pushes a copy of the most recent value back to stack 0. The `#` redefines (0|0) and `_` adds the two values together. Then the result is pushed to stack 0 before entering the loop again. The new value is printed in the next iteration.
