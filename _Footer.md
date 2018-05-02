@@ -1,1 +1,1 @@
-[Online Interpreter](https://thewastl.github.io/Reflections/reflections.html)
+[Online Interpreter](https://thewastl.github.io/Reflections/reflections.html) +++ [Map of functions](https://thewastl.github.io/Reflections/field.html)
